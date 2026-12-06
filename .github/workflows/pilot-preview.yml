@@ -1,0 +1,57 @@
+
+name: Pilot design preview
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [pilot/editorial-white-orange]
+
+permissions:
+  contents: read
+
+jobs:
+  build-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pilot branch
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+
+      - name: Build Jekyll site
+        run: bundle exec jekyll build --destination _site
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Chromium
+        run: npx --yes playwright install --with-deps chromium
+
+      - name: Capture homepage previews
+        run: |
+          python3 -m http.server 4000 --directory _site > /tmp/jekyll-preview.log 2>&1 &
+          for i in {1..20}; do
+            if curl --silent --fail http://127.0.0.1:4000/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          npx --yes playwright screenshot --browser chromium --full-page http://127.0.0.1:4000/ preview.png
+          npx --yes playwright screenshot --browser chromium --viewport-size="390,844" --full-page http://127.0.0.1:4000/ preview-mobile.png
+
+      - name: Upload preview files
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-design-preview
+          path: |
+            preview.png
+            preview-mobile.png
+            _site/
+          retention-days: 7
