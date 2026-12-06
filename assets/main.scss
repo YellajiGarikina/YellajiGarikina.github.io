@@ -347,3 +347,17 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
     margin-top: 38px;
   }
 }
+
+/* Center the title and publication date on individual article pages. */
+.post-header {
+  text-align: center;
+}
+
+.post-header .post-title {
+  text-align: center;
+}
+
+.post-header .post-meta {
+  display: block;
+  margin: 8px 0 0;
+}
