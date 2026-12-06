@@ -5,7 +5,7 @@ date: 2026-11-21
 tags: [deepfakes, liveness-detection, ai-security]
 ---
 
-### A Gadget From a Heist Show
+A Gadget From a Heist Show
 
 I was watching Lupin Part 4 recently, and there's a scene where a gadget swaps someone's face on camera in real time. Whoever the camera records just shows up as someone else. It's a flashy plot device, but as a security tester my first reaction wasn't "cool gadget." It was "how close is this to something real, and how would you actually catch it?"
 
