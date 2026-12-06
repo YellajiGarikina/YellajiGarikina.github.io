@@ -147,9 +147,10 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
   letter-spacing: -0.025em;
 }
 
-.post-list p {
+.post-list p,
+.post-list p span {
   margin: 0;
-  color: var(--cb-muted);
+  color: #77736d !important;
   font-size: 0.94rem;
   line-height: 1.65;
 }
