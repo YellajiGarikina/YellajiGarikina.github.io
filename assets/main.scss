@@ -5,3 +5,191 @@
 .tags-overview a { margin-right: 4px; }
 .tag-count { font-size: 0.8em; color: #888; }
 .post-meta { font-size: 0.85em; color: #888; margin-left: 8px; }
+
+
+/* CyberBlog AI — editorial magazine pilot */
+:root {
+  --cb-bg: #faf9f6;
+  --cb-surface: #ffffff;
+  --cb-ink: #242321;
+  --cb-muted: #77736d;
+  --cb-line: #e9e5de;
+  --cb-orange: #d96c32;
+  --cb-orange-dark: #b95120;
+  --cb-soft-orange: #fff1e8;
+}
+
+html, body {
+  background: var(--cb-bg) !important;
+  color: var(--cb-ink) !important;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+a, .post-link, .site-nav .page-link {
+  color: var(--cb-orange-dark);
+}
+
+a:hover, .post-link:hover, .site-nav .page-link:hover {
+  color: var(--cb-orange);
+  text-decoration-color: var(--cb-orange);
+}
+
+.wrapper {
+  max-width: 1120px;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.site-header {
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 4px solid var(--cb-orange);
+  border-bottom: 1px solid var(--cb-line);
+}
+
+.site-title, .site-title:visited {
+  color: var(--cb-ink);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.site-title:hover {
+  color: var(--cb-orange-dark);
+}
+
+.site-nav .page-link {
+  color: var(--cb-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.page-content {
+  padding: 52px 0 72px;
+}
+
+.home .page-heading {
+  margin: 0 0 18px;
+  color: var(--cb-ink);
+  font-size: clamp(2.3rem, 5vw, 4.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+}
+
+.home > p:first-of-type {
+  max-width: 760px;
+  margin: 0 0 12px;
+  color: var(--cb-muted);
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.home > p:first-of-type::first-letter {
+  color: var(--cb-orange);
+}
+
+.post-list-heading {
+  margin: 52px 0 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--cb-line);
+  color: var(--cb-ink);
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-left: 0;
+  list-style: none;
+}
+
+.post-list > li {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 0;
+  padding: 24px 25px 22px;
+  border: 1px solid var(--cb-line);
+  border-radius: 10px;
+  background: var(--cb-surface);
+  transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.post-list > li:hover {
+  border-color: #e8b293;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(55, 38, 24, 0.06);
+}
+
+.post-meta {
+  display: inline-block;
+  margin: 0 0 10px;
+  color: var(--cb-orange-dark);
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.post-list h3 {
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
+
+.post-link, .post-link:visited {
+  color: var(--cb-ink);
+  font-size: 1.22rem;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+}
+
+.post-list p {
+  margin: 0;
+  color: var(--cb-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.rss-subscribe {
+  margin-top: 28px;
+  color: var(--cb-muted);
+  font-size: 0.9rem;
+}
+
+.site-footer {
+  background: #f2f0eb;
+  border-top: 1px solid var(--cb-line);
+}
+
+.footer-heading {
+  color: var(--cb-ink);
+  font-weight: 800;
+}
+
+@media screen and (max-width: 700px) {
+  .wrapper {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .page-content {
+    padding: 34px 0 52px;
+  }
+
+  .post-list {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .post-list > li {
+    padding: 21px;
+  }
+
+  .post-list-heading {
+    margin-top: 38px;
+  }
+}
