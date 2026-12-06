@@ -156,6 +156,21 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
   line-height: 1.65;
 }
 
+/* Keep Markdown headings used as automatic excerpts visually consistent with paragraphs. */
+.post-list h1,
+.post-list h2,
+.post-list h3:not(:has(a.post-link)),
+.post-list h4,
+.post-list h5,
+.post-list h6 {
+  margin: 0 0 10px;
+  color: var(--cb-muted);
+  font-size: 0.94rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.65;
+}
+
 .post-list > li > h3 + h3 {
   color: var(--cb-muted) !important;
   font-size: 0.94rem;
