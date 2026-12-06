@@ -155,6 +155,14 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
   line-height: 1.65;
 }
 
+.post-list h3:not(:has(.post-link)) {
+  color: var(--cb-muted) !important;
+  font-size: 0.94rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.65;
+}
+
 .rss-subscribe {
   margin-top: 28px;
   color: var(--cb-muted);
