@@ -246,3 +246,8 @@ body {
   margin-top: 28px;
   font-size: 0.9rem;
 }
+
+.site-title::after {
+  content: ".";
+  color: var(--cb-orange);
+}
