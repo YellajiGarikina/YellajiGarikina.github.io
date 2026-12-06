@@ -361,3 +361,14 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
   display: block;
   margin: 8px 0 0;
 }
+
+/* Reliable article-only alignment overrides for Minima post layouts. */
+.post-title {
+  text-align: center !important;
+}
+
+.post .post-meta {
+  display: block;
+  margin: 8px 0 0 !important;
+  text-align: center !important;
+}
