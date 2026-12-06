@@ -387,3 +387,28 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
 .post .post-content td {
   text-align: center;
 }
+
+
+/* Make every line inside an article center-aligned, including nested elements. */
+.post .post-content,
+.post .post-content * {
+  text-align: center !important;
+}
+
+.post .post-content ul,
+.post .post-content ol {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+.post .post-content blockquote {
+  border-left: 0;
+  border-top: 3px solid var(--cb-orange);
+  border-bottom: 1px solid var(--cb-line);
+  padding: 1em 0;
+}
+
+.post .post-content pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
