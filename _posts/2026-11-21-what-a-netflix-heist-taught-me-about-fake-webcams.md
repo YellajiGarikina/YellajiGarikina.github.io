@@ -3,6 +3,7 @@ layout: post
 title: "What a Netflix Heist Taught Me About Fake Webcams"
 date: 2026-11-21
 tags: [deepfakes, liveness-detection, ai-security]
+excerpt: "I was watching Lupin Part 4 recently, and there's a scene where a gadget swaps someone's face on camera in real time."
 ---
 
 ### A Gadget From a Heist Show
