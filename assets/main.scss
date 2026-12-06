@@ -372,3 +372,18 @@ a:hover, .post-link:hover, .site-nav .page-link:hover {
   margin: 8px 0 0 !important;
   text-align: center !important;
 }
+
+
+
+/* Center the complete article presentation: title, date, and body text. */
+.post .post-header,
+.post .post-title,
+.post .post-meta,
+.post .post-content {
+  text-align: center !important;
+}
+
+.post .post-content th,
+.post .post-content td {
+  text-align: center;
+}
