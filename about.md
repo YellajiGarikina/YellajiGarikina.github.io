@@ -6,12 +6,12 @@ permalink: /about/
 
 **Hacker by trade, defender by purpose.**
 
-I've spent the last five years breaking into web applications, APIs, and mobile apps for a living — finding the gaps before someone with worse intentions does. The attack surface never stays still for long, and that's the part I actually enjoy: there's always something new worth poking at.
+I test web applications, APIs and mobile apps for security problems, and I've been doing it for about five years. The job is to find the weak spots before someone with bad intentions does. I enjoy it because the attack surface keeps changing, so there is always something new to dig into.
 
-This blog documents lab walkthroughs, testing methodology, and recurring patterns observed across security testing work.
+This blog is where I write up lab walkthroughs, how I approach testing, and patterns I keep running into across my work.
 
-It also doubles as a running record of that growth — real exploitation work, documented as it happens.
+It's also a record of how my skills are growing. Everything here is real hands-on work, written up as I go.
 
 **Connect:**
-- GitHub: [https://github.com/YellajiGarikina](https://github.com/YellajiGarikina)
-- LinkedIn: [https://www.linkedin.com/in/yellajigarikina23476/](https://www.linkedin.com/in/yellajigarikina23476/)
+- [GitHub](https://github.com/YellajiGarikina)
+- [LinkedIn](https://www.linkedin.com/in/yellajigarikina23476/)
