@@ -416,3 +416,41 @@ html { scroll-behavior: smooth; }
     display: none;
   }
 }
+
+/* ---------- Code blocks that match the theme ---------- */
+.post-content .highlighter-rouge,
+.post-content .highlight {
+  background: transparent;
+}
+
+.post-content pre,
+.post-content pre.highlight {
+  margin: 1.2em 0;
+  padding: 14px 18px;
+  border: 1px solid var(--cb-line);
+  border-radius: 8px;
+  background: #f4f2ee;
+  color: var(--cb-ink);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  overflow-x: auto;
+}
+
+.post-content pre code {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+}
+
+.post-content p code,
+.post-content li code,
+.post-content td code {
+  padding: 0.12em 0.4em;
+  border: 0;
+  border-radius: 4px;
+  background: #f1eee9;
+  color: #8f421f;
+  font-size: 0.88em;
+}
