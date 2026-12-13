@@ -2,7 +2,7 @@
 layout: post
 title: "RAG Poisoning Causes a Denial of Service, Not a Data Leak"
 date: 2026-12-05
-tags: [RAG, LLM Security, Prompt Injection, Denial of Service]
+tags: [rag, llm-security, prompt-injection, denial-of-service]
 ---
 
 The [first post in this series]({% post_url 2026-10-27-rag-chatbot-doesnt-check-who-is-asking %}) covered a missing access control check that let any user retrieve any other user's confidential documents. This post covers a different problem entirely: what happens when one of the documents in the knowledge base isn't confidential, just hostile.
