@@ -2,7 +2,7 @@
 layout: post
 title: "Fixing the RAG Chatbot: What Actually Closes an Access-Control Leak and a Poisoning DoS"
 date: 2026-12-12
-tags: [RAG, LLM Security, Prompt Injection, Access Control, Remediation]
+tags: [rag, llm-security, prompt-injection, access-control, remediation]
 ---
 
 The first two posts in this series found two separate failures in the same small RAG chatbot: an access-control leak, and a poisoning-driven denial of service that showed up differently across four different models. This post is about trying to actually fix both, and about two fixes that each looked reasonable at first and didn't fully hold up the same way.
