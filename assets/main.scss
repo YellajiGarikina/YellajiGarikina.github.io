@@ -454,3 +454,8 @@ html { scroll-behavior: smooth; }
   color: #8f421f;
   font-size: 0.88em;
 }
+
+/* ---------- Site title: no underline on hover ---------- */
+.site-title:hover {
+  text-decoration: none;
+}
