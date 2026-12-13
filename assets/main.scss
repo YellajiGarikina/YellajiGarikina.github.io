@@ -251,3 +251,6 @@ body {
   content: ".";
   color: var(--cb-orange);
 }
+
+a:visited { color: var(--cb-orange-dark); }
+a:visited:hover { color: var(--cb-orange); }
