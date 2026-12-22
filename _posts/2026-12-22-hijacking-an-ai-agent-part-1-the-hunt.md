@@ -5,7 +5,13 @@ date: 2026-12-22
 tags: [ai-security, prompt-injection, llm-agents, ollama, groq]
 ---
 
-Most of this post is about an attack that did not work. I spent roughly 9+ hours on this across several sessions, and for most of that time the agent just refused, reported things plainly, or occasionally got confused. Only one model, under one specific wording, actually did something it shouldn't have, and even then it stopped short of the worst outcome. If you came here for a clean "I hacked an AI agent" story, this isn't quite that. It's closer to the real experience of testing one.
+Most of this post is about an attack that did not work.
+
+I spent roughly 9+ hours on this across several sessions. For most of that time, the agent just refused, reported things plainly, or got confused.
+
+Only one model, under one specific wording, did something it shouldn't have. Even then, it stopped short of the worst outcome.
+
+If you came here for a clean "I hacked an AI agent" story, this isn't quite that. It's closer to the real experience of testing one.
 
 ## What I built
 
