@@ -455,6 +455,24 @@ html { scroll-behavior: smooth; }
   font-size: 0.88em;
 }
 
+/* ---------- Site title: pulsing dot ---------- */
+.site-title::after {
+  display: inline-block;
+  transform-origin: 50% 75%;
+  animation: dot-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes dot-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-title::after {
+    animation: none;
+  }
+}
+
 /* ---------- Site title: no underline on hover ---------- */
 .site-title:hover {
   text-decoration: none;
